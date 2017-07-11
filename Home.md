@@ -27,5 +27,5 @@ _You can send your textures through PR's (Pull Requests), simply follow the arti
 _**It is recommended to make few textures in the first PR's and wait for technical evaluation to avoid too much work being rejected.**_
 
 ## Algumas ferramentas úteis _(some useful tools)_
-* [GIMP](www.gimp.org)
-* [Pinta](pinta-project.com)
+* [GIMP](www.gimp.org) mais completo _(more complete)_
+* [Pinta](pinta-project.com) simples _(simples)_
