@@ -8,4 +8,5 @@
 # Mods suportados _(supported mods)_
 | Mod/Modpack/Game | Texturas (textures) | Normal |
 | --- | --- | --- |
-| [Minetest_Game](https://github.com/BrunoMine/macrotex/tree/minetest_game) | 100% | 100% |
+| [Minetest_Game](https://github.com/BrunoMine/macrotex/archive/minetest_game.zip) | 100% | 100% |
+| [3d_armor](https://github.com/BrunoMine/macrotex/archive/3d_armor.zip) | 100% | 100% |
