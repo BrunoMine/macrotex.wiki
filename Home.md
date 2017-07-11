@@ -10,7 +10,6 @@
 * philipbenr
 * Zeg'9
 * tobyplow
-* você também pode contribuir
 
 # Mods suportados _(supported mods)_
 | Mod/Modpack/Game | Texturas (textures) | Normal |
