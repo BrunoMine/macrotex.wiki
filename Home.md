@@ -22,5 +22,10 @@
 # Contribuindo _(contributing)_
 Você pode enviar suas texturas através de PR's (Pull Requests), basta seguir as características artísticas do projeto e informar uma licença compatível (CC BY-SA 3.0 por exemplo). 
 **É recomentado fazer poucas texturas nos primeiros PR's e aguardar avaliação técnica para evitar que muito trabalho seja reprovado.**
+
 _You can send your textures through PR's (Pull Requests), simply follow the artistic characteristics of the project and inform a compatible license (CC BY-SA 3.0 for example)._
 _**It is recommended to make few textures in the first PR's and wait for technical evaluation to avoid too much work being rejected.**_
+
+## Algumas ferramentas úteis _(some useful tools)_
+* [GIMP](www.gimp.org)
+* [Pinta](pinta-project.com)
