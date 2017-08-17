@@ -18,7 +18,7 @@
 | [3d_armor](https://github.com/BrunoMine/macrotex/archive/3d_armor.zip) | 100% | 100% |
 | [Mesecons](https://github.com/BrunoMine/macrotex/archive/mesecons.zip) | 100% | 100% |
 | [MacroTintas](https://github.com/BrunoMine/macrotex/archive/macrotintas.zip) | 100% | 100% |
-| [Farming Redo](https://github.com/BrunoMine/macrotex/archive/farming_redo.zip) | 1% | 0% |
+| [Farming](https://github.com/BrunoMine/macrotex/archive/farming.zip) | 14% | 30% |
 
 # Contribuindo _(contributing)_
 Você pode enviar suas texturas através de PR's (Pull Requests), basta seguir as características artísticas do projeto e informar uma licença compatível (CC BY-SA 3.0 por exemplo). 
