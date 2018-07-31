@@ -19,6 +19,7 @@
 | [Mesecons](https://github.com/BrunoMine/macrotex/archive/mesecons.zip) | 100% | 100% |
 | [MacroTintas](https://github.com/BrunoMine/macrotex/archive/macrotintas.zip) | 100% | 100% |
 | [Farming](https://github.com/BrunoMine/macrotex/archive/farming.zip) | 100% | 9% |
+| [Xdecor](https://github.com/BrunoMine/macrotex/archive/xdecor.zip) | 100% | 0% |
 
 # Contribuindo _(contributing)_
 Você pode enviar suas texturas através de PR's (Pull Requests), basta seguir as características artísticas do projeto e informar uma licença compatível (CC BY-SA 3.0 por exemplo). 
