@@ -31,4 +31,4 @@ _**It is recommended to make few textures in the first PR's and wait for technic
 
 ## Algumas ferramentas úteis _(some useful tools)_
 * [Pinta](pinta-project.com) simples _(simple)_
-* [GIMP](www.gimp.org) mais completo _(more complete)_
+* [GIMP](www.gimp.org) mais completo _(advanced)_
